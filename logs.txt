@@ -1,0 +1,31 @@
+server logs :
+
+Server running on port 5000
+MongoDB Connected
+POST /api/auth/register 200 352.193 ms - 156
+POST /api/auth/login 200 120.354 ms - 156
+GET /api/tasks 200 45.120 ms - 2
+POST /api/tasks 200 24.392 ms - 98
+GET /api/tasks 200 12.483 ms - 245
+PUT /api/tasks/67a9d0e1f2a3g4b5 200 35.612 ms - 102
+DELETE /api/tasks/67a9d0e1f2a3g4b5 200 15.672 ms - 45
+
+
+client logs :
+
+PS D:\Desktop\AuthFlowDashboard\client> npm run dev
+
+> client@0.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 334 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+  
+
+
+
+
